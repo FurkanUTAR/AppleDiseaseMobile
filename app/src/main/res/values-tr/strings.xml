@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elma Hastalığı AI</string>
+    <string name="take_photo">Fotoğraf Çek</string>
+    <string name="select_gallery">Galeriden Seç</string>
+    <string name="please_select_image">Lütfen bir yaprak fotoğrafı çekin veya seçin.</string>
+    <string name="uploading_image">Resim sunucuya gönderiliyor...</string>
+    <string name="diagnosis_result">Teşhis: %1$s</string>
+    <string name="confidence_score">Doğruluk Oranı: %%%1$s</string>
+    <string name="error_server">Hata: Sunucu resmi analiz edemedi.</string>
+    <string name="error_reading_image">Hata: Resim okunurken bir sorun oluştu.</string>
+    <string name="error_connection">Bağlantı Hatası: %1$s</string>
+    <string name="app_title">Elma Hastalığı Teşhis AI</string>
+    
+    <!-- Diseases -->
+    <string name="disease_powdery_mildew">Külleme (Powdery Mildew)</string>
+    <string name="disease_altenaria_leaf_spot">Alternaria Yaprak Lekesi</string>
+    <string name="disease_apple_scab">Elma Karalekesi (Apple Scab)</string>
+    <string name="disease_black_rot">Siyah Çürüklük (Black Rot)</string>
+    <string name="disease_cedar_apple_rust">Sedir Elma Pası</string>
+    <string name="disease_healthy">Sağlıklı (Healthy)</string>
+    <string name="disease_unknown">Bilinmeyen Hastalık</string>
+</resources>

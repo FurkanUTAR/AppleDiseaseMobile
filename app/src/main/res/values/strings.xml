@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">AppleDiseaseMobile</string>
+    <string name="take_photo">Take a Photo</string>
+    <string name="select_gallery">Select from Gallery</string>
+    <string name="please_select_image">Please take or select a leaf photo.</string>
+    <string name="uploading_image">Sending image to server...</string>
+    <string name="diagnosis_result">Diagnosis: %1$s</string>
+    <string name="confidence_score">Confidence Score: %%%1$s</string>
+    <string name="error_server">Error: Server could not analyze the image.</string>
+    <string name="error_reading_image">Error: Could not read the image.</string>
+    <string name="error_connection">Connection Error: %1$s</string>
+    <string name="app_title">Apple Disease Diagnosis AI</string>
+
+    <!-- Diseases -->
+    <string name="disease_powdery_mildew">Powdery Mildew</string>
+    <string name="disease_altenaria_leaf_spot">Alternaria Leaf Spot</string>
+    <string name="disease_apple_scab">Apple Scab</string>
+    <string name="disease_black_rot">Black Rot</string>
+    <string name="disease_cedar_apple_rust">Cedar Apple Rust</string>
+    <string name="disease_healthy">Healthy</string>
+    <string name="disease_unknown">Unknown Disease</string>
 </resources>
