@@ -4,7 +4,7 @@
     <string name="take_photo">Fotoğraf Çek</string>
     <string name="select_gallery">Galeriden Seç</string>
     <string name="please_select_image">Lütfen bir yaprak fotoğrafı çekin veya seçin.</string>
-    <string name="uploading_image">Resim sunucuya gönderiliyor...</string>
+    <string name="uploading_image">Resim sunucuya gönderiliyor…</string>
     <string name="diagnosis_result">Teşhis: %1$s</string>
     <string name="confidence_score">Doğruluk Oranı: %%%1$s</string>
     <string name="error_server">Hata: Sunucu resmi analiz edemedi.</string>

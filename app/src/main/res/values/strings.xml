@@ -1,9 +1,9 @@
 <resources>
-    <string name="app_name">AppleDiseaseMobile</string>
+    <string name="app_name">Apple Disease AI</string>
     <string name="take_photo">Take a Photo</string>
     <string name="select_gallery">Select from Gallery</string>
     <string name="please_select_image">Please take or select a leaf photo.</string>
-    <string name="uploading_image">Sending image to server...</string>
+    <string name="uploading_image">Sending image to server…</string>
     <string name="diagnosis_result">Diagnosis: %1$s</string>
     <string name="confidence_score">Confidence Score: %%%1$s</string>
     <string name="error_server">Error: Server could not analyze the image.</string>
